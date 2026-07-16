@@ -1,0 +1,5 @@
+interface:
+  display_name: "Human Web Design"
+  short_description: "Brand-aware web design with purposeful motion"
+  default_prompt: "Use $design-human-websites to design a distinctive website with an appropriate brand mode and purposeful motion."
+
