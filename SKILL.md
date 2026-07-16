@@ -56,7 +56,7 @@ Use concrete copy and real media. Treat photographs, footage, diagrams, objects,
 
 ### 4. Choreograph motion
 
-Define motion before implementing it. Assign each animation one role: orient, reveal, explain, navigate, respond, or sustain atmosphere. Follow the mode-specific budgets and accessibility requirements in [motion-language.md](references/motion-language.md).
+Define motion before implementing it. Assign each animation one role: orient, reveal, explain, navigate, respond, or sustain atmosphere. Decide whether each major section boundary should cut cleanly, overlap, or blend into the next chapter. Blend sections only when the shared transition clarifies a relationship, carries a material or motif forward, or sustains an intentional narrative. Follow the mode-specific budgets and accessibility requirements in [motion-language.md](references/motion-language.md).
 
 ### 5. Implement and verify
 
@@ -93,4 +93,3 @@ Avoid these defaults unless the subject genuinely requires them:
 - Copying a reference site's composition, identity, or proprietary assets
 
 Use references as evidence for principles, not as templates to imitate.
-

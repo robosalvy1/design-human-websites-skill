@@ -76,6 +76,14 @@ Do not hijack ordinary scrolling. Use pinning sparingly and keep the next sectio
 
 Never make essential content readable only at one precise scroll position.
 
+## Section handoffs
+
+When the narrative benefits from continuity, choreograph the end of one section and the beginning of the next as one handoff. Use shared media, a continuing line or grid, a color-field takeover, a typographic carry, a mask reveal, or one pinned object that changes role across the boundary.
+
+Choose the handoff before animating either section. The outgoing content should finish its job as the incoming content becomes legible; do not stack unrelated entrance and exit effects. Keep the DOM and reading order conventional, limit overlap to the visual layer, and ensure anchors still land on an understandable section state.
+
+Use a clean cut when the topic, task, trust level, or conversion action changes sharply. Blending is a narrative tool, not a requirement for every boundary.
+
 ## Media policy
 
 - Autoplay video muted and `playsinline`; expose controls when sound or playback matters.
@@ -106,4 +114,3 @@ Verify:
 - Frame rate stays stable on representative mobile hardware.
 - Motion does not shift layout unexpectedly.
 - All continuous movement stops or simplifies under reduced motion.
-

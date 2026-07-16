@@ -84,6 +84,18 @@ Choose one primary rule:
 
 Vary section rhythm while preserving the rule. Avoid putting every section in the same centered max-width container.
 
+## Blend sections when the relationship calls for it
+
+Treat section boundaries as part of the composition. When two adjacent chapters belong to one idea, blend them with one shared device:
+
+- let an image, object, line, or typographic phrase cross the boundary;
+- continue a material, grid, or color field into the next chapter before it resolves;
+- let the outgoing section's media become the incoming section's background or mask;
+- use a pinned layer, controlled overlap, or crossfade to hand one subject to the next;
+- transform one meaningful motif instead of starting an unrelated animation.
+
+Use blending selectively. Important topic changes, conversion moments, and long-form scanning still need clear landmarks. Never blur every section into one continuous effect, obscure semantic order, or make content depend on a precise scroll position. On small screens or reduced motion, preserve the conceptual handoff with static overlap, shared color, or ordinary document flow.
+
 ## Color and material
 
 Start from the subject: ingredients, architecture, landscape, machinery, print, screens, archives, or local environment. Select colors and textures that could plausibly come from that world.
@@ -95,4 +107,3 @@ Use one dominant surface, one text system, and one signal accent before adding c
 Use vocabulary the business would actually use. Prefer concrete claims, named processes, locations, times, materials, constraints, and outcomes. Make labels and microcopy carry identity.
 
 Do not manufacture credibility. When real proof is unavailable, use honest descriptive content rather than fake numbers or endorsements.
-
