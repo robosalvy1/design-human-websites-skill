@@ -74,6 +74,7 @@ Before delivery, ask:
 - Is motion communicating hierarchy or behavior?
 - Are playful choices appropriate for the trust level?
 - Is the page recognizable from one cropped viewport?
+- Does a services section show the work, sequence, or decision behind the services, or has it collapsed into a catalog of interchangeable boxes?
 
 If the first answer is yes or the remaining answers are weak, revise the art direction rather than adding polish.
 
@@ -83,6 +84,8 @@ Avoid these defaults unless the subject genuinely requires them:
 
 - Gradient-on-black SaaS hero with floating glass cards
 - Repeated three-card grids used as the entire page structure
+- Large bordered service matrices with equal cells, oversized empty padding, tiny index numbers, and one arbitrary inverted hover tile
+- Turning every service into a card when photography, process, outcomes, or one flowing list would communicate the work better
 - Purple/cyan palettes chosen only to signal technology
 - Excessive pills, rounded rectangles, glow, blur, and uniform shadows
 - Generic blobs, sparkles, grid backgrounds, or orbiting badges without a brand reason

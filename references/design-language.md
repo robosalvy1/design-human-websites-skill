@@ -84,6 +84,22 @@ Choose one primary rule:
 
 Vary section rhythm while preserving the rule. Avoid putting every section in the same centered max-width container.
 
+## Service-business sections
+
+Treat a service list as a decision and proof surface, not a component inventory. Before choosing cards, identify what helps the customer understand or trust the work: visible outcomes, a sequence, service scale, seasonal timing, materials, location, or the difference between recurring care and one-time projects.
+
+For local and hands-on businesses, prefer one of these compositions:
+
+- pair a dominant project photograph with a compact, flowing service index;
+- alternate outcome-led service chapters with real media or material details;
+- group services by customer need, season, or project phase instead of giving every item equal weight;
+- use one featured service plus a quieter text list when the offerings have a real hierarchy;
+- let a work image, path, planting line, tool, or material sample cross the section boundary and carry the story forward.
+
+Do not default to a two-column matrix of large bordered cells. Specifically reject the combination of tiny index numbers, serif headings, long empty rectangles, thin rules, and a single inverted hover state: it reads like a generic design-system demo and hides the subject. Use a card only when the card has a distinct job such as comparison, selection, pricing, or drill-down. If removing the border would make the section fall apart, revisit the composition.
+
+Keep service names scannable and descriptions short. Use media to show the outcome, a small amount of metadata to clarify scope, and one obvious next action. On mobile, preserve the hierarchy as a clean sequence rather than shrinking a desktop grid.
+
 ## Blend sections when the relationship calls for it
 
 Treat section boundaries as part of the composition. When two adjacent chapters belong to one idea, blend them with one shared device:
